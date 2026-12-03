@@ -131,7 +131,4 @@ Official statistics are published by the **Macao Government Tourism Office (MGTO
 
 ## 8. GitHub repository
 
-A public GitHub repository containing all necessary components of the team's project work must be linked here.
-
-- Repository URL: `https://github.com/<your-account>/cisc7204-class-g-team01` _(replace with the actual public URL)_
-- To publish: initialize a Git repository in this archive folder, commit all files (excluding any large binaries not listed above), push to a public GitHub repository, and paste the URL in this section.
+- Repository URL: `https://github.com/Shan-Letian/cisc7204-Class_G-Team_01-FinalProjectArchive`
