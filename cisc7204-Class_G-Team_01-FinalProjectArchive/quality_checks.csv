@@ -1,0 +1,139 @@
+﻿module,file_name,check,status,observed,expected,detail
+tourism,tourism_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,36 rows; 14 columns,36 rows; unique period,Verified against module extraction metadata.
+tourism,tourism_quarterly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,12 rows; 10 columns,12 rows; unique period,Verified against module extraction metadata.
+tourism,tourism_monthly.csv,TOURISM_01 original SHA256 and 36 complete unique months,PASS,36,36,macao_visitor_arrivals_2023_2025.csv
+tourism,tourism_monthly.csv,TOURISM_02 original SHA256 and 36 complete unique months,PASS,36,36,macao_visitor_stay_type_2023_2025.csv
+tourism,tourism_monthly.csv,TOURISM_03 original SHA256 and 36 complete unique months,PASS,36,36,macao_hotel_guests_2023_2025.csv
+tourism,tourism_monthly.csv,TOURISM_04 original SHA256 and 36 complete unique months,PASS,36,36,macao_hotel_occupancy_2023_2025.csv
+tourism,tourism_monthly.csv,TOURISM_05 original SHA256 and 36 complete unique months,PASS,36,36,macao_visitor_average_stay_2023_2025.csv
+tourism,tourism_monthly.csv,TOURISM_06 original SHA256 and 36 complete unique months,PASS,36,36,macao_hotel_guest_average_stay_2023_2025.csv
+tourism,tourism_monthly.csv,Same-day plus overnight equals total for every month,PASS,36 exact equalities,36 exact equalities,No rounding tolerance needed for counts.
+tourism,tourism_monthly.csv,"Core metrics are numeric, nonmissing and nonnegative; occupancy range",PASS,all valid,all valid,Occupancy percent is between 0 and 100; share between 0 and 1.
+tourism,tourism_quarterly.csv,12 unique quarters with three actual months each,PASS,12; each 3 months,12; each 3 months,No quarterly expenditure is repeated as monthly observations.
+tourism,tourism_monthly.csv,Known difference against DSEC published 2025 annual guest total,NOTE,14559784,14559875 in DSEC Q4 tourism release,"Archived MGTO monthly sum differs by 91 guests (about 0.0006%). Values preserved, not silently corrected. Use one source vintage for final analysis."
+district,district_visits_by_source_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,3456 rows; 16 columns,3456 rows; unique period;district_id;visitor_source,Verified against module extraction metadata.
+district,district_stay_by_source_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,3456 rows; 16 columns,3456 rows; unique period;district_id;visitor_source,Verified against module extraction metadata.
+district,district_visits_by_mainland_province_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,8640 rows; 18 columns,8640 rows; unique period;district_id;mainland_province,Verified against module extraction metadata.
+district,district_stay_by_mainland_province_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,8640 rows; 18 columns,8640 rows; unique period;district_id;mainland_province,Verified against module extraction metadata.
+district,district_hourly_headcount_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,20736 rows; 14 columns,20736 rows; unique period;district_id;hour,Verified against module extraction metadata.
+district,district_monthly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,864 rows; 16 columns,864 rows; unique period;district_id,Verified against module extraction metadata.
+district,district_lookup.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,24 rows; 7 columns,24 rows; unique district_id,Verified against module extraction metadata.
+district,district_visits_by_source_monthly.csv,row_count,PASS,3456,3456,
+district,district_visits_by_source_monthly.csv,month_coverage,PASS,"[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]","[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]",
+district,district_visits_by_source_monthly.csv,district_count,PASS,24,24,
+district,district_visits_by_source_monthly.csv,visits_missing,PASS,0,0,
+district,district_visits_by_source_monthly.csv,visits_negative,PASS,0,0,
+district,district_visits_by_source_monthly.csv,duplicate_primary_keys,PASS,0,0,
+district,district_visits_by_source_monthly.csv,csv_roundtrip_row_count,PASS,3456,3456,
+district,district_visits_by_source_monthly.csv,visits_roundtrip_exact,PASS,True,True,
+district,district_stay_by_source_monthly.csv,row_count,PASS,3456,3456,
+district,district_stay_by_source_monthly.csv,month_coverage,PASS,"[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]","[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]",
+district,district_stay_by_source_monthly.csv,district_count,PASS,24,24,
+district,district_stay_by_source_monthly.csv,average_stay_minutes_missing,PASS,0,0,
+district,district_stay_by_source_monthly.csv,average_stay_minutes_negative,PASS,0,0,
+district,district_stay_by_source_monthly.csv,duplicate_primary_keys,PASS,0,0,
+district,district_stay_by_source_monthly.csv,csv_roundtrip_row_count,PASS,3456,3456,
+district,district_stay_by_source_monthly.csv,average_stay_minutes_roundtrip_exact,PASS,True,True,
+district,district_visits_by_mainland_province_monthly.csv,row_count,PASS,8640,8640,
+district,district_visits_by_mainland_province_monthly.csv,month_coverage,PASS,"[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]","[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]",
+district,district_visits_by_mainland_province_monthly.csv,district_count,PASS,24,24,
+district,district_visits_by_mainland_province_monthly.csv,visits_missing,PASS,5,5,Published N/A values preserved as blanks; see value_status and source_value.
+district,district_visits_by_mainland_province_monthly.csv,visits_negative,PASS,0,0,
+district,district_visits_by_mainland_province_monthly.csv,duplicate_primary_keys,PASS,0,0,
+district,district_visits_by_mainland_province_monthly.csv,csv_roundtrip_row_count,PASS,8640,8640,
+district,district_visits_by_mainland_province_monthly.csv,visits_roundtrip_exact,PASS,True,True,
+district,district_stay_by_mainland_province_monthly.csv,row_count,PASS,8640,8640,
+district,district_stay_by_mainland_province_monthly.csv,month_coverage,PASS,"[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]","[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]",
+district,district_stay_by_mainland_province_monthly.csv,district_count,PASS,24,24,
+district,district_stay_by_mainland_province_monthly.csv,average_stay_minutes_missing,PASS,16,16,Published N/A values preserved as blanks; see value_status and source_value.
+district,district_stay_by_mainland_province_monthly.csv,average_stay_minutes_negative,PASS,0,0,
+district,district_stay_by_mainland_province_monthly.csv,duplicate_primary_keys,PASS,0,0,
+district,district_stay_by_mainland_province_monthly.csv,csv_roundtrip_row_count,PASS,8640,8640,
+district,district_stay_by_mainland_province_monthly.csv,average_stay_minutes_roundtrip_exact,PASS,True,True,
+district,district_hourly_headcount_monthly.csv,row_count,PASS,20736,20736,
+district,district_hourly_headcount_monthly.csv,month_coverage,PASS,"[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]","[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]",
+district,district_hourly_headcount_monthly.csv,district_count,PASS,24,24,
+district,district_hourly_headcount_monthly.csv,headcount_missing,PASS,0,0,
+district,district_hourly_headcount_monthly.csv,headcount_negative,PASS,0,0,
+district,district_hourly_headcount_monthly.csv,duplicate_primary_keys,PASS,0,0,
+district,district_hourly_headcount_monthly.csv,csv_roundtrip_row_count,PASS,20736,20736,
+district,district_hourly_headcount_monthly.csv,headcount_roundtrip_exact,PASS,True,True,
+district,district_monthly.csv,row_count,PASS,864,864,
+district,district_monthly.csv,month_coverage,PASS,"[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]","[""2023-01"",""2023-02"",""2023-03"",""2023-04"",""2023-05"",""2023-06"",""2023-07"",""2023-08"",""2023-09"",""2023-10"",""2023-11"",""2023-12"",""2024-01"",""2024-02"",""2024-03"",""2024-04"",""2024-05"",""2024-06"",""2024-07"",""2024-08"",""2024-09"",""2024-10"",""2024-11"",""2024-12"",""2025-01"",""2025-02"",""2025-03"",""2025-04"",""2025-05"",""2025-06"",""2025-07"",""2025-08"",""2025-09"",""2025-10"",""2025-11"",""2025-12""]",
+district,district_monthly.csv,district_count,PASS,24,24,
+district,district_monthly.csv,visits_missing,PASS,0,0,
+district,district_monthly.csv,visits_negative,PASS,0,0,
+district,district_monthly.csv,average_stay_minutes_missing,PASS,0,0,
+district,district_monthly.csv,average_stay_minutes_negative,PASS,0,0,
+district,district_monthly.csv,duplicate_primary_keys,PASS,0,0,
+district,district_monthly.csv,csv_roundtrip_row_count,PASS,864,864,
+district,district_monthly.csv,visits_roundtrip_exact,PASS,True,True,
+district,district_monthly.csv,average_stay_minutes_roundtrip_exact,PASS,True,True,
+district,district_lookup.csv,row_count,PASS,24,24,
+district,district_lookup.csv,duplicate_primary_keys,PASS,0,0,
+district,district_lookup.csv,csv_roundtrip_row_count,PASS,24,24,
+expenditure,visitor_expenditure_quarterly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,12 rows; 11 columns,12 rows; unique period,Verified against module extraction metadata.
+expenditure,visitor_expenditure_by_type_quarterly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,36 rows; 12 columns,36 rows; unique period;visitor_type,Verified against module extraction metadata.
+expenditure,visitor_expenditure_by_category_quarterly.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,168 rows; 13 columns,168 rows; unique period;visitor_type;expense_category,Verified against module extraction metadata.
+expenditure,,2023-Q1 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2023-Q1 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q1 overnight category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q1 same_day category percap reconciliation,PASS,0,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q2 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2023-Q2 total category percap reconciliation,PASS,-1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q2 overnight category percap reconciliation,PASS,1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q2 same_day category percap reconciliation,PASS,-1,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q3 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2023-Q3 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q3 overnight category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q3 same_day category percap reconciliation,PASS,1,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q4 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2023-Q4 total category percap reconciliation,PASS,-1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q4 overnight category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2023-Q4 same_day category percap reconciliation,PASS,0,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q1 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2024-Q1 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q1 overnight category percap reconciliation,PASS,-1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q1 same_day category percap reconciliation,PASS,-1,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q2 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2024-Q2 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q2 overnight category percap reconciliation,PASS,1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q2 same_day category percap reconciliation,PASS,0,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q3 type amount reconciliation,PASS,-1000000,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2024-Q3 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q3 overnight category percap reconciliation,PASS,-1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q3 same_day category percap reconciliation,PASS,0,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q4 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2024-Q4 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q4 overnight category percap reconciliation,PASS,1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2024-Q4 same_day category percap reconciliation,PASS,-1,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q1 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2025-Q1 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q1 overnight category percap reconciliation,PASS,1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q1 same_day category percap reconciliation,PASS,-1,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q2 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2025-Q2 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q2 overnight category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q2 same_day category percap reconciliation,PASS,0,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q3 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2025-Q3 total category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q3 overnight category percap reconciliation,PASS,0,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q3 same_day category percap reconciliation,PASS,0,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q4 type amount reconciliation,PASS,0,1000000,Published totals rounded to nearest million MOP; sum may differ by 1 million.
+expenditure,,2025-Q4 total category percap reconciliation,PASS,-1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q4 overnight category percap reconciliation,PASS,-1,5,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025-Q4 same_day category percap reconciliation,PASS,-1,4,Category values and overall per-capita values are separately rounded to MOP. Derived percentages need not sum exactly to 100.
+expenditure,,2025 quarterly total agrees with annual official total,PASS,,,
+policy,policy_context.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,4 rows; 15 columns,4 rows; unique policy_id,Verified against module extraction metadata.
+policy,community_routes_context.csv,"Reopen CSV, row count, unique primary key, complete column dictionary and UTF-8 BOM",PASS,4 rows; 16 columns,4 rows; unique route_id,Verified against module extraction metadata.
+policy,,policy_key_unique,PASS,4,4,
+policy,,route_key_unique,PASS,4,4,
+policy,,dates_ordered,PASS,announcement <= start <= end for all four rows,,
+policy,,status_as_of_2026_10_29,PASS,"{""P01"":""completed"",""P02"":""ongoing"",""P03"":""ongoing"",""P04"":""announced""}",,
+policy,,utf8_bom_csv_reopened,PASS,Both CSV files reopened with expected row count,,
+cross_table,tourism_quarterly.csv;visitor_expenditure_quarterly.csv,Quarter keys align one-to-one,PASS,12 matching quarters,2023-Q1 to 2025-Q4,Tourism counts are aggregated from monthly records; spending remains quarterly.
+cross_table,tourism_monthly.csv;district_monthly.csv;district_lookup.csv,Month and district completeness,PASS,36 months x 24 districts,864 district-month rows,District visit measures are not added to border-entry counts.
+cross_table,visitor_expenditure_quarterly.csv,2025 annual spending control,PASS,80122000000,80122000000,MOP; sum of four current-quarter totals.
+cross_table,district_visits_by_mainland_province_monthly.csv;district_stay_by_mainland_province_monthly.csv,Published N/A preserved with flags,PASS,5 visit cells and 16 stay cells,"21 numeric blanks, source_value N/A, status published_n_a",Core district tables have no missing values; optional detail retains published missingness.
+independent_audit,district_monthly.csv,Every main district metric checked against original cells,PASS,1728 matching metric values,864 visits plus 864 average-stay values,"Independent read-only verification covered all 36 months and 24 districts, including text-formatted years in November and December 2025."
+independent_audit,visitor_expenditure_quarterly.csv;visitor_expenditure_by_type_quarterly.csv;visitor_expenditure_by_category_quarterly.csv,Every direct expenditure value checked against current-year source cells,PASS,264 matching published values,12 quarters x (6 type amount/per-capita values plus 14 category values plus 2 duplicated overall values),"Original year headers and quarter titles checked, including reversed year-column order and annual-versus-quarterly titles."
